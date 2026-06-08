@@ -1,0 +1,64 @@
+# Compiled FoxPro - source is in .PRG files
+*.FXP
+
+# Clipper compiled objects - source is in .PRG files
+*.OBJ
+
+# Backup / old / temp
+*.BAK
+*.OLD
+*.$$$
+*.ERR
+*.PIF
+CHKLIST.CPS
+
+# Third-party tools / compilers / runtimes (not application code)
+ARC.EXE
+ARJ.EXE
+BACKUP.EXE
+CLIPPER.EXE
+FOXBIND.EXE
+FOXDOC.EXE
+FOXPCOMP.EXE
+MAKE.EXE
+MFOXPLUS.EXE
+PACMAN.EXE
+PLINK86.EXE
+DEVIRUS.COM
+FOXCODE.COM
+FOXGEN.COM
+FOXVIEW.COM
+SWITCH.EXE
+
+# Libraries and support files (third-party)
+*.LIB
+*.H
+*.MAC
+*.OVL
+*.RSC
+*.HLP
+*.MSG
+P900.CDE
+
+# FoxPro tools
+FOXINST.DBF
+FOXINST.FOX
+FOXINST.FXP
+FOXINST.IDX
+FOXINST.OBJ
+FOXINST.PRG
+FOXVINST.FOX
+FOXVINST.FXP
+FOXVINST.OBJ
+FOXVINST.PRG
+FOXVIEW.*
+FOXDOC.EXE
+
+# Archives
+*.ARC
+*.LZH
+
+# Windows shortcuts / metadata
+*.pif
+Thumbs.db
+.DS_Store

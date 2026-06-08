@@ -1,0 +1,83 @@
+Application: GESTION DU STOCK
+Auteur: GUETTARI MOULDI
+03/31/93   12:36:25
+Diagramme d'Arborescence
+
+-------------------------------------------------------------------------------
+
+AUTOR.PRG
+ÃÄÄÄÄDATE() (function  in ?)
+ÃÄÄÄÄCOLOR.PRG
+ÃÄÄÄÄTIME() (function  in ?)
+ÃÄÄÄÄINKEY() (function  in ?)
+ÃÄÄÄÄUPPER() (function  in ?)
+ÃÄÄÄÄCHR() (function  in ?)
+ÃÄÄÄÄSTC01.PRG
+³    ÃÄÄÄÄDATE() (function  in ?)
+³    ÃÄÄÄÄSPACE() (function  in ?)
+³    ÃÄÄÄÄCHR() (function  in ?)
+³    ÃÄÄÄÄREPLICATE() (function  in ?)
+³    ÃÄÄÄÄTIME() (function  in ?)
+³    ÃÄÄÄÄINKEY() (function  in ?)
+³    ÃÄÄÄÄUPPER() (function  in ?)
+³    ÃÄÄÄÄMSCRAS.PRG
+³    ÃÄÄÄÄMSSUAS.PRG
+³    ÃÄÄÄÄMSCOAS.PRG
+³    ÃÄÄÄÄMSCRCL.PRG
+³    ÃÄÄÄÄMSSUCL.PRG
+³    ÃÄÄÄÄMSCOCL.PRG
+³    ÃÄÄÄÄMSCRFR.PRG
+³    ÃÄÄÄÄMSMOFR.PRG
+³    ÃÄÄÄÄMSSUFR.PRG
+³    ÃÄÄÄÄMSCOFR.PRG
+³    ÀÄÄÄÄMSCOAT.PRG
+ÃÄÄÄÄSTC03.PRG
+³    ÃÄÄÄÄDATE() (function  in ?)
+³    ÃÄÄÄÄSPACE() (function  in ?)
+³    ÃÄÄÄÄCHR() (function  in ?)
+³    ÃÄÄÄÄREPLICATE() (function  in ?)
+³    ÃÄÄÄÄTIME() (function  in ?)
+³    ÃÄÄÄÄINKEY() (function  in ?)
+³    ÃÄÄÄÄUPPER() (function  in ?)
+³    ÃÄÄÄÄMSMVTS.PRG
+³    ÃÄÄÄÄMSMVTM.PRG
+³    ÃÄÄÄÄMSMVTC.PRG
+³    ÃÄÄÄÄBONLI.PRG
+³    ÃÄÄÄÄREEDF.PRG
+³    ÃÄÄÄÄPAYEM.PRG
+³    ÃÄÄÄÄAVOIR.PRG
+³    ÃÄÄÄÄEDIFIMP.PRG
+³    ÃÄÄÄÄCONRELE.PRG
+³    ÃÄÄÄÄRELEVE.PRG
+³    ÃÄÄÄÄEDBLCL.PRG
+³    ÃÄÄÄÄCTFIMP.PRG
+³    ÃÄÄÄÄCONFIMP.PRG
+³    ÃÄÄÄÄHELP3.PRG
+³    ÃÄÄÄÄEDMVTT.PRG
+³    ÀÄÄÄÄMSMVTT.PRG
+ÃÄÄÄÄSTC02.PRG
+³    ÃÄÄÄÄDATE() (function  in ?)
+³    ÃÄÄÄÄSPACE() (function  in ?)
+³    ÃÄÄÄÄCHR() (function  in ?)
+³    ÃÄÄÄÄREPLICATE() (function  in ?)
+³    ÃÄÄÄÄTIME() (function  in ?)
+³    ÃÄÄÄÄINKEY() (function  in ?)
+³    ÃÄÄÄÄUPPER() (function  in ?)
+³    ÃÄÄÄÄMSEDST.PRG
+³    ÃÄÄÄÄMSEDSTM.PRG
+³    ÃÄÄÄÄMSMVA.PRG
+³    ÃÄÄÄÄMSMVJ.PRG
+³    ÃÄÄÄÄMSEDCL.PRG
+³    ÃÄÄÄÄMSEDFN.PRG
+³    ÃÄÄÄÄGCEDBA.PRG
+³    ÃÄÄÄÄMSCON1.PRG
+³    ÃÄÄÄÄGCEDF.PRG
+³    ÃÄÄÄÄGCCONF.PRG
+³    ÃÄÄÄÄMSCON3.PRG
+³    ÀÄÄÄÄHELP2.PRG
+ÃÄÄÄÄHELP1.PRG
+ÃÄÄÄÄMSW.PRG
+ÃÄÄÄÄSPACE() (function  in ?)
+ÃÄÄÄÄEDTOTVA.PRG
+ÀÄÄÄÄTOTVA.PRG
+

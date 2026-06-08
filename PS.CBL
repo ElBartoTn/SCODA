@@ -1,0 +1,10 @@
+       IDENTIFICATION DIVISION.
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+       COPY "D:\SCODA\PS.wks".
+       SCREEN SECTION.
+       COPY "D:\SCODA\PS.ss".
+       PROCEDURE DIVISION.
+           DISPLAY G-PS.
+           ACCEPT G-PS.
+           STOP RUN.

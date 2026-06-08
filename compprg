@@ -1,0 +1,81 @@
+Compiling A2012.PRG
+Compiling PROCS.PRG
+Compiling STC01.PRG
+Compiling BONLIPRO.PRG
+Compiling PROCBLPR.PRG
+Compiling STC03.PRG
+Compiling STC02.PRG
+Compiling ETLNTX.PRG
+Compiling MSW.PRG
+Compiling MSCHIFA.PRG
+Compiling TOTVA.PRG
+Compiling MSCRAS.PRG
+Compiling MSSUAS.PRG
+Compiling MSCOAS.PRG
+Compiling MSCRCL.PRG
+Compiling MSSUCL.PRG
+Compiling MSCOCL.PRG
+Compiling MSCRFR.PRG
+Compiling MSMOFR.PRG
+Compiling MSSUFR.PRG
+Compiling MSCOFR.PRG
+Compiling MSCOAT.PRG
+Compiling MSMVTS.PRG
+Compiling MSMVTM.PRG
+Compiling MSMVTC.PRG
+Compiling BONLI.PRG
+Compiling PROCBL.PRG
+Compiling REEDFJ.PRG
+Compiling PREEDFJ.PRG
+Compiling REEDF.PRG
+Compiling PREEDF.PRG
+Compiling PAYEM.PRG
+Compiling AVOIR.PRG
+Compiling PROCA.PRG
+Compiling AVANCE.PRG
+Compiling STC04.PRG
+Compiling MODFUK.PRG
+line 437:  REPLACE error
+                       replace qtestk = qtestk+gliv
+                                      ^
+line 437:  REPLACE error
+                       replace qtestk 
+                                      ^
+Compiling EDIFIMP.PRG
+Compiling CONRELE.PRG
+Compiling RELCON.PRG
+Compiling RELEVE.PRG
+Compiling RELC.PRG
+Compiling EDBLCL.PRG
+Compiling CTFIMP.PRG
+Compiling CONFIMP.PRG
+Compiling REEDAV.PRG
+Compiling PREEDAV.PRG
+Compiling EDMVTT.PRG
+Compiling MSMVTT.PRG
+Compiling MSEDST.PRG
+Compiling MSEDSTM.PRG
+Compiling MSMVA.PRG
+Compiling MSMVJ.PRG
+Compiling MSEDCL.PRG
+Compiling MSEDFN.PRG
+Compiling GCEDBA.PRG
+Compiling MSCON1.PRG
+Compiling GCEDF.PRG
+Compiling GCCONF.PRG
+Compiling MSCON3.PRG
+Compiling HELP2.PRG
+Compiling MSEDAR.PRG
+Compiling MSMVTR.PRG
+Compiling BONLIP.PRG
+Compiling PROCBLP.PRG
+Compiling CONRELEG.PRG
+Compiling RELCONG.PRG
+Compiling REEDBL.PRG
+Compiling PREEDBL.PRG
+Compiling MSCHIFAP.PRG
+Compiling TOTVAP.PRG
+Compiling ENTFIM.PRG
+Compiling MSCOSTM.PRG
+2 errors     
+Code size 203777, Symbols 11008, Constants 99231

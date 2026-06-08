@@ -1,0 +1,68 @@
+Application: GESTION DU STOCK
+Auteur: GUETTARI MOULDI
+03/31/93   12:36:28
+Liste des fichiers
+
+-------------------------------------------------------------------------------
+
+Programmes et proc‚dures:
+  AUTOR.PRG
+  AVOIR.PRG
+  BONLI.PRG
+  CHR()             (fonction  dans ?)
+  COLOR.PRG
+  CONFIMP.PRG
+  CONRELE.PRG
+  CTFIMP.PRG
+  DATE()            (fonction  dans ?)
+  EDBLCL.PRG
+  EDIFIMP.PRG
+  EDMVTT.PRG
+  EDTOTVA.PRG
+  GCCONF.PRG
+  GCEDBA.PRG
+  GCEDF.PRG
+  HELP1.PRG
+  HELP2.PRG
+  HELP3.PRG
+  INKEY()           (fonction  dans ?)
+  MSCOAS.PRG
+  MSCOAT.PRG
+  MSCOCL.PRG
+  MSCOFR.PRG
+  MSCON1.PRG
+  MSCON3.PRG
+  MSCRAS.PRG
+  MSCRCL.PRG
+  MSCRFR.PRG
+  MSEDCL.PRG
+  MSEDFN.PRG
+  MSEDST.PRG
+  MSEDSTM.PRG
+  MSMOFR.PRG
+  MSMVA.PRG
+  MSMVJ.PRG
+  MSMVTC.PRG
+  MSMVTM.PRG
+  MSMVTS.PRG
+  MSMVTT.PRG
+  MSSUAS.PRG
+  MSSUCL.PRG
+  MSSUFR.PRG
+  MSW.PRG
+  PAYEM.PRG
+  REEDF.PRG
+  RELEVE.PRG
+  REPLICATE()       (fonction  dans ?)
+  SPACE()           (fonction  dans ?)
+  STC01.PRG
+  STC02.PRG
+  STC03.PRG
+  TIME()            (fonction  dans ?)
+  TOTVA.PRG
+  UPPER()           (fonction  dans ?)
+
+Fichier(s) proc‚dure:
+  PROCS.PRG
+
+

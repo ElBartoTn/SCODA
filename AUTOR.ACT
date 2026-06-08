@@ -1,0 +1,158 @@
+    1  *:*********************************************************************
+    2  *:
+    3  *:      Programme: AUTOR.PRG
+    4  *:
+    5  *:    Application: GESTION DU STOCK
+    6  *:         Auteur: GUETTARI MOULDI
+    7  *:      Copyright (c) 1993, MOULDI
+    8  *:Derniäre modification: 05/27/92      3:41
+    9  *:
+   10  *:        Appelle: DATE()         (function  in ?)
+   11  *:               : COLOR.PRG
+   12  *:               : TIME()         (function  in ?)
+   13  *:               : INKEY()        (function  in ?)
+   14  *:               : UPPER()        (function  in ?)
+   15  *:               : CHR()          (function  in ?)
+   16  *:               : STC01.PRG
+   17  *:               : STC03.PRG
+   18  *:               : STC02.PRG
+   19  *:               : HELP1.PRG
+   20  *:               : MSW.PRG
+   21  *:               : SPACE()        (function  in ?)
+   22  *:               : EDTOTVA.PRG
+   23  *:               : TOTVA.PRG
+   24  *:
+   25  *:   DocumentÇ le: 03/31/93 at 12:36               FoxDoc  version 1.0
+   26  *:*********************************************************************
+   27      ****** menustc.prg  *****
+   28      set date fren
+   29      clear
+   30    …Õdo while .t.
+   31    ∫    set talk off
+   32    ∫    set safety off
+   33    ∫    set score  off
+   34    ∫    nomst='SCODA COMMERCE DE GROS  '
+   35    ∫    set procedure to procs
+   36    ∫    today=date()
+   37    ∫    ***********************************************
+   38    ∫    
+   39    ∫    do color with "F"
+   40    ∫    clear
+   41    ∫    today=date()
+   42    ∫    @ 0,0 say  nomst
+   43    ∫    @ 2,16 say "     G E S T I O N     C O M M E R C I A L E      "
+   44    ∫    
+   45    ∫    @ 6,6 say "   TENUE     "
+   46    ∫    @ 6,44 say " MOUVEMENTS   "
+   47    ∫    @ 14,6 say " DIVERS      "
+   48    ∫    @ 14,44 say " INFORMATION  "
+   49    ∫    set color to g
+   50    ∫    @ 8,7 say "[A].   Des articles      "
+   51    ∫    @ 9,7 say "       Des fiches clients"
+   52    ∫    @ 10,7 say "       Des fiches fournis"
+   53    ∫    @ 11,7 say "[I].   Demande de prix   "
+   54    ∫    @ 8,45 say "[B].  Bons d'appros        "
+   55    ∫    @ 9,45 say "      Bons de Livraisons   "
+   56    ∫    @ 10,45 say "      Factures             "
+   57    ∫    @ 11,45 say "      Avoirs               "
+   58    ∫    @ 16,7 say "[C].   Editions ...         "
+   59    ∫    @ 17,7 say "       Consultations ...    "
+   60    ∫    * 18,7 SAY "[F].   Indexsation  fichiers"
+   61    ∫    * 19,7 SAY "[G].   Modif. No de Facture"
+   62    ∫    @ 20,7 say "[J].   Cumul des T.V.A"
+   63    ∫    @ 16,45 say "[D]. Sauvegarde & Archives ."
+   64    ∫    @ 17,45 say "[E].   Guide d'utilisation"
+   65    ∫    @ 18,49 say "Date           Heure"
+   66    ∫    @ 19,47 say today
+   67    ∫    @ 19,63 say time()
+   68    ∫    set color to /w
+   69    ∫    @ 22,14 say "€ Entrez votre choix (A - J, ou X pour quitter) [ ]€"
+   70    ∫    set color to w
+   71    ∫    
+   72    ∫    ***********************************************
+   73    ∫    i=0
+   74    ∫  …Õdo while i=0
+   75    ∫  ∫    i=inkey()
+   76    ∫  ∫    @ 19,63 say time()
+   77    ∫  ∫    @ 22,63 say ""
+   78    ∫  ∫  ⁄ƒif upper(chr(i))$"ABCDEFGIJX"
+   79    ∫  vÕÕÕÕÕÕÕexit
+   80    ∫  ∫  ¿ƒendif
+   81    ∫  ∫    i=0
+   82    ∫  »Õenddo
+   83    ∫    
+   84    ∫  ’Õdo case
+   85    ∫  ≥    
+   86    ∫  ≥    
+   87    ∫  ∆Õcase chr(i) $ "Xx"
+   88  <ÕÕÕÕÕÕÕÕÕreturn
+   89    ∫  ≥    
+   90    ∫  ∆Õcase chr(i) $ "Aa"
+   91    ∫  ≥    do stc01
+   92    ∫  ≥    
+   93    ∫  ∆Õcase chr(i) $ "Bb"
+   94    ∫  ≥    do stc03
+   95    ∫  ≥    
+   96    ∫  ∆Õcase chr(i) $ "Cc"
+   97    ∫  ≥    do stc02
+   98    ∫  ∆Õcase chr(i) $ "Dd"
+   99    ∫  ≥    clear
+  100    ∫  ≥    r=" "
+  101    ∫  ≥    @ 5,10 to 15,60 double
+  102    ∫  ≥    @ 7,15 say "PHASE DE SAUVEGARDDE          "
+  103    ∫  ≥    @ 9,15 say "MONTER LA DISQUETTE No 1 DU JOUR :"
+  104    ∫  ≥    @ 9,50 say date()
+  105    ∫  ≥    @ 11,15 say "SI VOUS ETES PRET TAPER  (O/N)  : " get r
+  106    ∫  ≥    read
+  107    ∫  ≥  ⁄ƒif upper(r) = "O"
+  108    ∫  ≥  ≥    run backup *.dbf a:
+  109    ∫  ≥  ≥    @ 22,10 say "SAUVEGARDE TERMINEE TAPER UNE TOUCHE POUR REVENIR AU MENU" get r
+  110    ∫  ≥  ≥    read
+  111    ∫  ≥  ¿ƒendif
+  112    ∫  ≥    
+  113    ∫  ∆Õcase chr(i) $ "Ee"
+  114    ∫  ≥    do help1
+  115    ∫  ≥    *    CASE CHR(i) $ "fF"
+  116    ∫  ≥    *           DO etlntx
+  117    ∫  ≥    *    CASE CHR(i) $ "fF"
+  118    ∫  ≥    *           DO FACT
+  119    ∫  ≥    *    CASE CHR(i) $ "gG"
+  120    ∫  ≥    *           DO REEDF
+  121    ∫  ≥    *    CASE CHR(i) $ "gG"
+  122    ∫  ≥    *           DO fichier
+  123    ∫  ∆Õcase chr(i) $ "iI"
+  124    ∫  ≥    do msw
+  125    ∫  ∆Õcase chr(i) $ "Jj"
+  126    ∫  ≥    clear
+  127    ∫  ≥    rp=space(1)
+  128    ∫  ≥    set colo to /w
+  129    ∫  ≥    @1,0
+  130    ∫  ≥    @24,0
+  131    ∫  ≥    @ 1,0 say "       CUMULES     DES   T.V.A.   &   FACTURE  SANS T.V.A. "
+  132    ∫  ≥    set colo to w
+  133    ∫  ≥    set colo to gr/r
+  134    ∫  ≥    @0,0
+  135    ∫  ≥    @0,0 say nomst
+  136    ∫  ≥    @0,63 say "Gestion De Stock"
+  137    ∫  ≥    set colo to w
+  138    ∫  ≥    @3,0 to 22,79 double
+  139    ∫  ≥    @ 10,20 say 'Ecran Imprimante (E/I) '
+  140    ∫  ≥    @ 10,45 get rp
+  141    ∫  ≥    read
+  142    ∫  ≥    @ 10,45 say rp
+  143    ∫  ≥  ⁄ƒif upper(rp) # 'E' .and. upper(rp) # 'I'
+  144    ^ÕÕÕÕÕÕÕÕÕÕloop
+  145    ∫  ≥  ¿ƒendif
+  146    ∫  ≥  ⁄ƒif upper(rp) = 'I'
+  147    ∫  ≥  ≥    do edtotva
+  148    ∫  ≥  √ƒelse
+  149    ∫  ≥  ≥    do totva
+  150    ∫  ≥  ¿ƒendif
+  151    ∫  ≥    
+  152    ∫  ‘Õendcase
+  153    »Õenddo
+  154      clos data
+  155      return
+  156      ****
+  157      **
+  159      *: EOF: AUTOR.ACT

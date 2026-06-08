@@ -1,0 +1,185 @@
+    1  *:*********************************************************************
+    2  *:
+    3  *:      Programme: STC01.PRG
+    4  *:
+    5  *:    Application: GESTION DU STOCK
+    6  *:         Auteur: GUETTARI MOULDI
+    7  *:      Copyright (c) 1993, MOULDI
+    8  *:DerniŠre modification: 12/11/91      0:09
+    9  *:
+   10  *:     Appel‚ par: AUTOR.PRG                     
+   11  *:
+   12  *:        Appelle: DATE()         (function  in ?)
+   13  *:               : SPACE()        (function  in ?)
+   14  *:               : CHR()          (function  in ?)
+   15  *:               : REPLICATE()    (function  in ?)
+   16  *:               : TIME()         (function  in ?)
+   17  *:               : INKEY()        (function  in ?)
+   18  *:               : UPPER()        (function  in ?)
+   19  *:               : MSCRAS.PRG
+   20  *:               : MSSUAS.PRG
+   21  *:               : MSCOAS.PRG
+   22  *:               : MSCRCL.PRG
+   23  *:               : MSSUCL.PRG
+   24  *:               : MSCOCL.PRG
+   25  *:               : MSCRFR.PRG
+   26  *:               : MSMOFR.PRG
+   27  *:               : MSSUFR.PRG
+   28  *:               : MSCOFR.PRG
+   29  *:               : MSCOAT.PRG
+   30  *:
+   31  *:   Document‚ le: 03/31/93 at 12:36               FoxDoc  version 1.0
+   32  *:*********************************************************************
+   33      **Program.: stc01.PRG
+   34      set date fren
+   35    ÉÍdo while .t.
+   36    º    set color to w/b
+   37    º    clear
+   38    º    set talk off
+   39    º    today=date()
+   40    º    nomst='SCODA COMMERCE DE GROS  '
+   41    º    set color to r
+   42    º    @ 1,9 to 3,69
+   43    º    @ 4,1 to 23,77 double
+   44    º    @ 6,3 to 12,37
+   45    º    @ 5,4 to 7,20 double
+   46    º    @ 6,5 say space(15)
+   47    º    @ 6,41 to 12,75
+   48    º    @ 5,42 to 7,59 double
+   49    º    @ 6,43 say space(16)
+   50    º    @ 14,3 to 21,37
+   51    º    @ 13,4 to 15,20 double
+   52    º    @ 14,5 say space(15)
+   53    º    @ 14,41 to 21,75
+   54    º    @ 13,42 to 15,59 double
+   55    º    @ 14,43 say space(16)
+   56    º    
+   57    º    @ 5,2 say chr(176)+chr(176)
+   58    º    @ 6,2 say chr(176)
+   59    º    @ 7,2 say chr(176)
+   60    º    @ 8,2 say chr(176)
+   61    º    @ 9,2 say chr(176)
+   62    º    @ 10,2 say chr(176)
+   63    º    @ 11,2 say chr(176)
+   64    º    @ 12,2 say chr(176)
+   65    º    @ 13,2 say chr(176)+chr(176)
+   66    º    @ 14,2 say chr(176)
+   67    º    @ 15,2 say chr(176)
+   68    º    @ 16,2 say chr(176)
+   69    º    @ 17,2 say chr(176)
+   70    º    @ 18,2 say chr(176)
+   71    º    @ 19,2 say chr(176)
+   72    º    @ 20,2 say chr(176)
+   73    º    @ 21,2 say chr(176)
+   74    º    @ 22,2 say replicate(chr(176),75)
+   75    º    @ 21,76 say chr(176)
+   76    º    @ 20,76 say chr(176)
+   77    º    @ 19,76 say chr(176)
+   78    º    @ 18,76 say chr(176)
+   79    º    @ 17,76 say chr(176)
+   80    º    @ 16,76 say chr(176)
+   81    º    @ 15,76 say chr(176)
+   82    º    @ 14,76 say chr(176)
+   83    º    @ 13,60 say replicate(chr(176),17)
+   84    º    @ 12,76 say chr(176)
+   85    º    @ 11,76 say chr(176)
+   86    º    @ 10,76 say chr(176)
+   87    º    @ 9,76 say chr(176)
+   88    º    @ 8,76 say chr(176)
+   89    º    @ 7,76 say chr(176)
+   90    º    @ 6,76 say chr(176)
+   91    º    @ 5,60 say replicate(chr(176),17)
+   92    º    @ 5,21 say replicate(chr(176),21)
+   93    º    @ 6,38 say replicate(chr(176),3)
+   94    º    @ 7,38 say replicate(chr(176),3)
+   95    º    @ 8,38 say replicate(chr(176),3)
+   96    º    @ 9,38 say replicate(chr(176),3)
+   97    º    @ 10,38 say replicate(chr(176),3)
+   98    º    @ 11,38 say replicate(chr(176),3)
+   99    º    @ 12,38 say replicate(chr(176),3)
+  100    º    @ 13,21 say replicate(chr(176),21)
+  101    º    @ 14,38 say replicate(chr(176),3)
+  102    º    @ 15,38 say replicate(chr(176),3)
+  103    º    @ 16,38 say replicate(chr(176),3)
+  104    º    @ 17,38 say replicate(chr(176),3)
+  105    º    @ 18,38 say replicate(chr(176),3)
+  106    º    @ 19,38 say replicate(chr(176),3)
+  107    º    @ 20,38 say replicate(chr(176),3)
+  108    º    @ 21,38 say replicate(chr(176),3)
+  109    º    @ 0,0 say  nomst
+  110    º    set color to /w
+  111    º    set color to g
+  112    º    @ 2,12 say "      M E N U    D E S   M I S E   A   J O U R        "
+  113    º    @ 6,5 say " A R T I C L E "
+  114    º    @ 6,44 say " C L I E N T S "
+  115    º    @ 14,5 say " FOURNISSEURS "
+  116    º    @ 14,44 say " DATE/TIME "
+  117    º    set color to r
+  118    º    @ 8,9 say "[A].  Tenue des articles"
+  119    º    @ 9,9 say "[B].  Suppression d'article"
+  120    º    @ 10,9 say "[C].  Consultation d'article"
+  121    º    @ 11,9 say "[L].  Consultation total    "
+  122    º    set color to gr
+  123    º    @ 8,47 say "[D].  Tenue des Clients   "
+  124    º    @ 09,47 say "[E].  Suppression Client   "
+  125    º    @ 10,47 say "[F].  Consultation Client   "
+  126    º    set color to g
+  127    º    @ 16,9 say "[G].  Tenue des fournisseurs"
+  128    º    @ 17,9 say "[H].  Modification fourniss"
+  129    º    @ 18,9 say "[I].  Suppression fourniss"
+  130    º    @ 19,9 say "[J].  Consultation fourniss"
+  131    º    * 16,47 SAY "[K].  Guide d'utilisation"
+  132    º    @ 18,49 say "DATE           HEURE"
+  133    º    @ 19,47 say today
+  134    º    @ 19,63 say time()
+  135    º    set color to w
+  136    º    @ 22,16 say "Û Entrez votre choix (A - L, ou X pour quitter) [ ] Û"
+  137    º    i=0
+  138    º  ÉÍdo while i=0
+  139    º  º    i=inkey()
+  140    º  º    @ 19,63 say time()
+  141    º  º    @ 22,65 say ""
+  142    º  º  ÚÄif upper(chr(i))$"ABCDEFGHHIJKLX"
+  143    º  vÍÍÍÍÍÍÍexit
+  144    º  º  ÀÄendif
+  145    º  º    i=0
+  146    º  ÈÍenddo
+  147    º    
+  148    º  ÕÍdo case
+  149    º  ³    
+  150    º  ³    
+  151    º  ÆÍcase chr(i) $ "Xx"
+  152    º  ³    
+  153  <ÍÍÍÍÍÍÍÍÍreturn
+  154    º  ³    
+  155    º  ÆÍcase chr(i) $ "Aa"
+  156    º  ³    do mscras
+  157    º  ÆÍcase chr(i) $ "Bb"
+  158    º  ³    do mssuas
+  159    º  ÆÍcase chr(i) $ "Cc"
+  160    º  ³    do mscoas
+  161    º  ÆÍcase chr(i) $ "Dd"
+  162    º  ³    do mscrcl
+  163    º  ÆÍcase chr(i) $ "Ee"
+  164    º  ³    do mssucl
+  165    º  ÆÍcase chr(i) $ "Ff"
+  166    º  ³    do mscocl
+  167    º  ÆÍcase chr(i) $ "Gg"
+  168    º  ³    do mscrfr
+  169    º  ÆÍcase chr(i) $ "Hh"
+  170    º  ³    do msmofr
+  171    º  ÆÍcase chr(i) $ "Ii"
+  172    º  ³    do mssufr
+  173    º  ÆÍcase chr(i) $ "Jj"
+  174    º  ³    do mscofr
+  175    º  ÆÍcase chr(i) $ "Ll"
+  176    º  ³    do mscoat
+  177    º  ³    *      CASE CHR(i) $ "Kk"
+  178    º  ³    *         DO HELP2
+  179    º  ÔÍendcase
+  180    ÈÍenddo
+  181      close data
+  182      return
+  183      **
+  184      *
+  186      *: EOF: STC01.ACT

@@ -1,0 +1,46 @@
+       identification division.
+       program-id.   ps.
+       ENVIRONMENT DIVISION.
+       CONFIGURATION SECTION.
+       SPECIAL-NAMES.
+              DECIMAL-POINT IS COMMA.
+       INPUT-OUTPUT SECTION.
+       FILE-CONTROL.
+		  select fps assign to semene
+		  organization indexed access dynamic
+		  record key num-ser.
+       data division.
+       file section.
+       fd   fps.
+       01   eps.
+	    02	num-ser.
+		02  ord-ser   pic   X(15).
+		02  lig-ser   pic   99.
+	    02	det-ser.
+		02  col-ser   pic   X  occurs 8 times.
+       01 nums PIC X(15).
+       01 numss PIC X(15).
+       01 FILLER.
+          03 OCCURS 14.
+           04 X12-1 PIC X.
+       01 FILLER.
+          03 OCCURS 14.
+           04 X12-2 PIC X.
+       01 FILLER.
+          03 OCCURS 14.
+           04 X12-3 PIC X.
+       01 FILLER.
+          03 OCCURS 14.
+           04 X12-4 PIC X.
+       01 FILLER.
+          03 OCCURS 14.
+           04 X12-5 PIC X.
+       01 FILLER.
+          03 OCCURS 14.
+           04 X12-6 PIC X.
+       01 FILLER.
+          03 OCCURS 14.
+           04 X12-7 PIC X.
+       01 FILLER.
+          03 OCCURS 14.
+           04 X12-8 PIC X.

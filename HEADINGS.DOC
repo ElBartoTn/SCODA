@@ -1,0 +1,132 @@
+*:*********************************************************************
+*:
+*:      Programme: AUTOR.PRG
+*:
+*:    Application: GESTION DU STOCK
+*:         Auteur: GUETTARI MOULDI
+*:      Copyright (c) 1993, MOULDI
+*:DerniŠre modification: 05/27/92      3:41
+*:
+*:        Appelle: DATE()         (function  in ?)
+*:               : COLOR.PRG
+*:               : TIME()         (function  in ?)
+*:               : INKEY()        (function  in ?)
+*:               : UPPER()        (function  in ?)
+*:               : CHR()          (function  in ?)
+*:               : STC01.PRG
+*:               : STC03.PRG
+*:               : STC02.PRG
+*:               : HELP1.PRG
+*:               : MSW.PRG
+*:               : SPACE()        (function  in ?)
+*:               : EDTOTVA.PRG
+*:               : TOTVA.PRG
+*:
+*:   Document‚ le: 03/31/93 at 12:36               FoxDoc  version 1.0
+*:*********************************************************************
+
+*:*********************************************************************
+*:
+*:      Programme: STC01.PRG
+*:
+*:    Application: GESTION DU STOCK
+*:         Auteur: GUETTARI MOULDI
+*:      Copyright (c) 1993, MOULDI
+*:DerniŠre modification: 12/11/91      0:09
+*:
+*:     Appel‚ par: AUTOR.PRG                     
+*:
+*:        Appelle: DATE()         (function  in ?)
+*:               : SPACE()        (function  in ?)
+*:               : CHR()          (function  in ?)
+*:               : REPLICATE()    (function  in ?)
+*:               : TIME()         (function  in ?)
+*:               : INKEY()        (function  in ?)
+*:               : UPPER()        (function  in ?)
+*:               : MSCRAS.PRG
+*:               : MSSUAS.PRG
+*:               : MSCOAS.PRG
+*:               : MSCRCL.PRG
+*:               : MSSUCL.PRG
+*:               : MSCOCL.PRG
+*:               : MSCRFR.PRG
+*:               : MSMOFR.PRG
+*:               : MSSUFR.PRG
+*:               : MSCOFR.PRG
+*:               : MSCOAT.PRG
+*:
+*:   Document‚ le: 03/31/93 at 12:36               FoxDoc  version 1.0
+*:*********************************************************************
+
+*:*********************************************************************
+*:
+*:      Programme: STC03.PRG
+*:
+*:    Application: GESTION DU STOCK
+*:         Auteur: GUETTARI MOULDI
+*:      Copyright (c) 1993, MOULDI
+*:DerniŠre modification: 08/28/92      4:09
+*:
+*:     Appel‚ par: AUTOR.PRG                     
+*:
+*:        Appelle: DATE()         (function  in ?)
+*:               : SPACE()        (function  in ?)
+*:               : CHR()          (function  in ?)
+*:               : REPLICATE()    (function  in ?)
+*:               : TIME()         (function  in ?)
+*:               : INKEY()        (function  in ?)
+*:               : UPPER()        (function  in ?)
+*:               : MSMVTS.PRG
+*:               : MSMVTM.PRG
+*:               : MSMVTC.PRG
+*:               : BONLI.PRG
+*:               : REEDF.PRG
+*:               : PAYEM.PRG
+*:               : AVOIR.PRG
+*:               : EDIFIMP.PRG
+*:               : CONRELE.PRG
+*:               : RELEVE.PRG
+*:               : EDBLCL.PRG
+*:               : CTFIMP.PRG
+*:               : CONFIMP.PRG
+*:               : HELP3.PRG
+*:               : EDMVTT.PRG
+*:               : MSMVTT.PRG
+*:
+*:   Document‚ le: 03/31/93 at 12:36               FoxDoc  version 1.0
+*:*********************************************************************
+
+*:*********************************************************************
+*:
+*:      Programme: STC02.PRG
+*:
+*:    Application: GESTION DU STOCK
+*:         Auteur: GUETTARI MOULDI
+*:      Copyright (c) 1993, MOULDI
+*:DerniŠre modification: 12/11/91      0:09
+*:
+*:     Appel‚ par: AUTOR.PRG                     
+*:
+*:        Appelle: DATE()         (function  in ?)
+*:               : SPACE()        (function  in ?)
+*:               : CHR()          (function  in ?)
+*:               : REPLICATE()    (function  in ?)
+*:               : TIME()         (function  in ?)
+*:               : INKEY()        (function  in ?)
+*:               : UPPER()        (function  in ?)
+*:               : MSEDST.PRG
+*:               : MSEDSTM.PRG
+*:               : MSMVA.PRG
+*:               : MSMVJ.PRG
+*:               : MSEDCL.PRG
+*:               : MSEDFN.PRG
+*:               : GCEDBA.PRG
+*:               : MSCON1.PRG
+*:               : GCEDF.PRG
+*:               : GCCONF.PRG
+*:               : MSCON3.PRG
+*:               : HELP2.PRG
+*:
+*:   Document‚ le: 03/31/93 at 12:36               FoxDoc  version 1.0
+*:*********************************************************************
+

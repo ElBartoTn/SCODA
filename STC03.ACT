@@ -1,0 +1,293 @@
+    1  *:*********************************************************************
+    2  *:
+    3  *:      Programme: STC03.PRG
+    4  *:
+    5  *:    Application: GESTION DU STOCK
+    6  *:         Auteur: GUETTARI MOULDI
+    7  *:      Copyright (c) 1993, MOULDI
+    8  *:DerniŠre modification: 08/28/92      4:09
+    9  *:
+   10  *:     Appel‚ par: AUTOR.PRG                     
+   11  *:
+   12  *:        Appelle: DATE()         (function  in ?)
+   13  *:               : SPACE()        (function  in ?)
+   14  *:               : CHR()          (function  in ?)
+   15  *:               : REPLICATE()    (function  in ?)
+   16  *:               : TIME()         (function  in ?)
+   17  *:               : INKEY()        (function  in ?)
+   18  *:               : UPPER()        (function  in ?)
+   19  *:               : MSMVTS.PRG
+   20  *:               : MSMVTM.PRG
+   21  *:               : MSMVTC.PRG
+   22  *:               : BONLI.PRG
+   23  *:               : REEDF.PRG
+   24  *:               : PAYEM.PRG
+   25  *:               : AVOIR.PRG
+   26  *:               : EDIFIMP.PRG
+   27  *:               : CONRELE.PRG
+   28  *:               : RELEVE.PRG
+   29  *:               : EDBLCL.PRG
+   30  *:               : CTFIMP.PRG
+   31  *:               : CONFIMP.PRG
+   32  *:               : HELP3.PRG
+   33  *:               : EDMVTT.PRG
+   34  *:               : MSMVTT.PRG
+   35  *:
+   36  *:   Document‚ le: 03/31/93 at 12:36               FoxDoc  version 1.0
+   37  *:*********************************************************************
+   38      ***gram.: stc03.prg
+   39      set date fren
+   40    ÉÍdo while .t.
+   41    º    set color to b
+   42    º    clear
+   43    º    set talk off
+   44    º    today=date()
+   45    º    @ 1,9 to 3,69
+   46    º    @ 4,1 to 23,77 double
+   47    º    @ 6,3 to 12,37
+   48    º    @ 5,4 to 7,20 double
+   49    º    @ 6,5 say space(15)
+   50    º    @ 6,41 to 12,75
+   51    º    @ 5,42 to 7,59 double
+   52    º    @ 6,43 say space(16)
+   53    º    @ 14,3 to 21,37
+   54    º    @ 13,4 to 15,20 double
+   55    º    @ 14,5 say space(15)
+   56    º    @ 14,41 to 21,75
+   57    º    @ 13,42 to 15,59 double
+   58    º    @ 14,43 say space(16)
+   59    º    
+   60    º    @ 5,2 say chr(176)+chr(176)
+   61    º    @ 6,2 say chr(176)
+   62    º    @ 7,2 say chr(176)
+   63    º    @ 8,2 say chr(176)
+   64    º    @ 9,2 say chr(176)
+   65    º    @ 10,2 say chr(176)
+   66    º    @ 11,2 say chr(176)
+   67    º    @ 12,2 say chr(176)
+   68    º    @ 13,2 say chr(176)+chr(176)
+   69    º    @ 14,2 say chr(176)
+   70    º    @ 15,2 say chr(176)
+   71    º    @ 16,2 say chr(176)
+   72    º    @ 17,2 say chr(176)
+   73    º    @ 18,2 say chr(176)
+   74    º    @ 19,2 say chr(176)
+   75    º    @ 20,2 say chr(176)
+   76    º    @ 21,2 say chr(176)
+   77    º    @ 22,2 say replicate(chr(176),75)
+   78    º    @ 21,76 say chr(176)
+   79    º    @ 20,76 say chr(176)
+   80    º    @ 19,76 say chr(176)
+   81    º    @ 18,76 say chr(176)
+   82    º    @ 17,76 say chr(176)
+   83    º    @ 16,76 say chr(176)
+   84    º    @ 15,76 say chr(176)
+   85    º    @ 14,76 say chr(176)
+   86    º    @ 13,60 say replicate(chr(176),17)
+   87    º    @ 12,76 say chr(176)
+   88    º    @ 11,76 say chr(176)
+   89    º    @ 10,76 say chr(176)
+   90    º    @ 9,76 say chr(176)
+   91    º    @ 8,76 say chr(176)
+   92    º    @ 7,76 say chr(176)
+   93    º    @ 6,76 say chr(176)
+   94    º    @ 5,60 say replicate(chr(176),17)
+   95    º    @ 5,21 say replicate(chr(176),21)
+   96    º    @ 6,38 say replicate(chr(176),3)
+   97    º    @ 7,38 say replicate(chr(176),3)
+   98    º    @ 8,38 say replicate(chr(176),3)
+   99    º    @ 9,38 say replicate(chr(176),3)
+  100    º    @ 10,38 say replicate(chr(176),3)
+  101    º    @ 11,38 say replicate(chr(176),3)
+  102    º    @ 12,38 say replicate(chr(176),3)
+  103    º    @ 13,21 say replicate(chr(176),21)
+  104    º    @ 14,38 say replicate(chr(176),3)
+  105    º    @ 15,38 say replicate(chr(176),3)
+  106    º    @ 16,38 say replicate(chr(176),3)
+  107    º    @ 17,38 say replicate(chr(176),3)
+  108    º    @ 18,38 say replicate(chr(176),3)
+  109    º    @ 19,38 say replicate(chr(176),3)
+  110    º    @ 20,38 say replicate(chr(176),3)
+  111    º    @ 21,38 say replicate(chr(176),3)
+  112    º    @ 0,0 say  nomst
+  113    º    set color to /w
+  114    º    set color to g
+  115    º    @ 2,12 say "      T E N U E    D E S    M O U V E M E N T S       "
+  116    º    @ 6,5 say " A P P R O S   "
+  117    º    @ 6,44 say "FACTURATION"
+  118    º    @ 14,5 say " E D I T I O N "
+  119    º    @ 14,44 say "INFORMATION"
+  120    º    set color to w
+  121    º    set color to r
+  122    º    @ 8,9 say "[A].  Tenue des Bons d'appro"
+  123    º    @ 9,9 say "[B].  Modification de Bons  "
+  124    º    @ 10,9 say "[C].  Consultation des Bons"
+  125    º    @ 11,9 say "[M].  Consul. Total des Bons"
+  126    º    set color to gr
+  127    º    @ 8,47 say "[D].  Gestion des Ventes   "
+  128    º    @ 9,47 say "[E].  Edition des Factures "
+  129    º    @ 10,47 say "[F].  Payement Des Factures"
+  130    º    @ 11,47 say "[G].  Facture Avoir        "
+  131    º    set color to w
+  132    º    @ 16,9 say "[H].  Facture Impayees    "
+  133    º    @ 17,9 say "[I].  Releve Client        "
+  134    º    @ 18,9 say "[J].  Balance Client       "
+  135    º    @ 19,9 say "[K].  Consulta. Des Impayees"
+  136    º    @ 20,9 say "[N].  Reedition Des Factures"
+  137    º    @ 16,47 say "[L].  Guide d'utilisation"
+  138    º    @ 18,49 say "DATE           HEURE"
+  139    º    @ 19,47 say today
+  140    º    @ 19,63 say time()
+  141    º    @ 22,16 say "Û Entrez votre choix (A - M, ou X pour quitter) [ ] Û"
+  142    º    set color to w
+  143    º    i=0
+  144    º  ÉÍdo while i=0
+  145    º  º    i=inkey()
+  146    º  º    @ 19,63 say time()
+  147    º  º    @ 22,65 say ""
+  148    º  º  ÚÄif upper(chr(i))$"ABCDEKFGJHILMNX"
+  149    º  vÍÍÍÍÍÍÍexit
+  150    º  º  ÀÄendif
+  151    º  º    i=0
+  152    º  ÈÍenddo
+  153    º    
+  154    º  ÕÍdo case
+  155    º  ³    
+  156    º  ³    
+  157    º  ÆÍcase chr(i) $ "Xx"
+  158  <ÍÍÍÍÍÍÍÍÍreturn
+  159    º  ³    
+  160    º  ÆÍcase chr(i) $ "Aa"
+  161    º  ³    do msmvts
+  162    º  ÆÍcase chr(i) $ "Bb"
+  163    º  ³    do msmvtm
+  164    º  ÆÍcase chr(i) $ "Cc"
+  165    º  ³    do msmvtc
+  166    º  ÆÍcase chr(i) $ "Dd"
+  167    º  ³    do  bonli
+  168    º  ÆÍcase chr(i) $ "eE"
+  169    º  ³    do reedf
+  170    º  ÆÍcase chr(i) $ "nN"
+  171    º  ³    do reedf
+  172    º  ÆÍcase chr(i) $ "fF"
+  173    º  ³    do payem
+  174    º  ÆÍcase chr(i) $ "Gg"
+  175    º  ³    *        DO AVANCE
+  176    º  ³    do avoir
+  177    º  ÆÍcase chr(i) $ "hH"
+  178    º  ³    do edifimp
+  179    º  ÆÍcase chr(i) $ "Ii"
+  180    º  ³    clear
+  181    º  ³    rp=space(1)
+  182    º  ³    set colo to /w
+  183    º  ³    @1,0
+  184    º  ³    @24,0
+  185    º  ³    @ 1,8 say "CONSULTATION   DES   RELEVES  CLIENTS  "
+  186    º  ³    set colo to w
+  187    º  ³    set colo to gr/r
+  188    º  ³    @0,0
+  189    º  ³    @0,0 say nomst
+  190    º  ³    @0,63 say "Gestion De Stock"
+  191    º  ³    set colo to w
+  192    º  ³    @3,0 to 22,79 double
+  193    º  ³    @ 10,20 say 'Ecran  Imprimante  (E/I) '
+  194    º  ³    @ 10,45 get rp
+  195    º  ³    read
+  196    º  ³    @ 10,45 say rp
+  197    º  ³  ÚÄif upper(rp) # 'E' .and. upper(rp) # 'I'
+  198    ^ÍÍÍÍÍÍÍÍÍÍloop
+  199    º  ³  ÀÄendif
+  200    º  ³  ÚÄif upper(rp) = 'E'
+  201    º  ³  ³    do conrele
+  202    º  ³  ÃÄelse
+  203    º  ³  ³    do releve
+  204    º  ³  ÀÄendif
+  205    º  ÆÍcase chr(i) $ "Jj"
+  206    º  ³    do edblcl
+  207    º  ÆÍcase chr(i) $ "kK"
+  208    º  ³    
+  209    º  ³    clear
+  210    º  ³    rp=space(1)
+  211    º  ³    set colo to /w
+  212    º  ³    @1,0
+  213    º  ³    @24,0
+  214    º  ³    @ 1,8 say "CONSULTATION   DES   FACTURES   IMPAYEES "
+  215    º  ³    set colo to w
+  216    º  ³    set colo to gr/r
+  217    º  ³    @0,0
+  218    º  ³    @0,0 say nomst
+  219    º  ³    @0,63 say "Gestion De Stock"
+  220    º  ³    set colo to w
+  221    º  ³    @3,0 to 22,79 double
+  222    º  ³    @ 10,20 say 'Totale  Partielle (T/P) '
+  223    º  ³    @ 10,45 get rp
+  224    º  ³    read
+  225    º  ³    @ 10,45 say rp
+  226    º  ³  ÚÄif upper(rp) # 'T' .and. upper(rp) # 'P'
+  227    ^ÍÍÍÍÍÍÍÍÍÍloop
+  228    º  ³  ÀÄendif
+  229    º  ³  ÚÄif upper(rp) = 'T'
+  230    º  ³  ³    do ctfimp
+  231    º  ³  ÃÄelse
+  232    º  ³  ³    do confimp
+  233    º  ³  ÀÄendif
+  234    º  ÆÍcase chr(i) $ "lL"
+  235    º  ³    do help3
+  236    º  ÆÍcase chr(i) $ "Mm"
+  237    º  ³    clear
+  238    º  ³    rp=space(1)
+  239    º  ³    set colo to /w
+  240    º  ³    @1,0
+  241    º  ³    @24,0
+  242    º  ³    @ 1,0 say "C O N S U L T A T I O N    T O T A L    D E S   B O N    D' A P P R O S"
+  243    º  ³    set colo to w
+  244    º  ³    set colo to gr/r
+  245    º  ³    @0,0
+  246    º  ³    @0,0 say nomst
+  247    º  ³    @0,63 say "Gestion De Stock"
+  248    º  ³    set colo to w
+  249    º  ³    @3,0 to 22,79 double
+  250    º  ³    @ 10,18 say 'Total / Fournisseur (T/F)  Autre touche pour quiter'
+  251    º  ³    rp = ' '
+  252    º  ³    @ 10,70 get rp
+  253    º  ³    read
+  254    º  ³    @ 10,70 say rp
+  255    º  ³  ÚÄif upper(rp) # 'T' .and. upper(rp) # 'F'
+  256    ^ÍÍÍÍÍÍÍÍÍÍloop
+  257    º  ³  ÀÄendif
+  258    º  ³  ÚÄif upper(rp) = 'F'
+  259    º  ³  ³    wcodf = '         '
+  260    º  ³  ³    @ 10,70 get wcodf
+  261    º  ³  ³    read
+  262    º  ³  ³    @ 10,70 say wcodf
+  263    º  ³  ³  ÚÄif wcodf # '         '
+  264    º  ³  ³  ³    ****          DO msmvtF
+  265    º  ³  ³  ÀÄendif
+  266    º  ³  ÃÄelse
+  267    º  ³  ³    @ 10,18 say 'Ecran Imprimante (E/I)  Autre touche pour quiter'
+  268    º  ³  ³    rp = ' '
+  269    º  ³  ³    @ 10,70 get rp
+  270    º  ³  ³    read
+  271    º  ³  ³    @ 10,70 say rp
+  272    º  ³  ³  ÚÄif upper(rp) # 'E' .and. upper(rp) # 'I'
+  273    ^ÍÍÍÍÍÍÍÍÍÍÍÍÍloop
+  274    º  ³  ³  ÀÄendif
+  275    º  ³  ³  ÚÄif upper(rp) = 'I'
+  276    º  ³  ³  ³    do edmvtt
+  277    º  ³  ³  ÃÄelse
+  278    º  ³  ³  ³    do msmvtt
+  279    º  ³  ³  ÀÄendif
+  280    º  ³  ÀÄendif
+  281    º  ³    
+  282    º  ÆÍcase chr(i) $ "nN"
+  283    º  ³    do reedf
+  284    º  ³    *     CASE CHR(i) $ "Pp"
+  285    º  ³    *        DO REEDAV
+  286    º  ÔÍendcase
+  287    ÈÍenddo
+  288      
+  289      close data
+  290      return
+  291      **
+  292      *
+  294      *: EOF: STC03.ACT
